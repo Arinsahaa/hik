@@ -1,0 +1,5 @@
+go to D:\Java\DemoProject
+type cmd
+java -version
+javac OracleConnectionEx.java
+java -cp ".;ojdbc8.jar" OracleConnectionEx
